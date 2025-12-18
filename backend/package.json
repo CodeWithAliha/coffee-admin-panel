@@ -1,0 +1,25 @@
+{
+  "name": "coffee-admin-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node src/utils/seedAdmin.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.x",
+    "cors": "^2.8.5",
+    "dotenv": "^16.x",
+    "express": "^4.22.1",
+    "jsonwebtoken": "^9.x",
+    "mongoose": "^7.x",
+    "multer": "^1.4.4"
+  },
+  "devDependencies": {
+    "jest": "^29.x",
+    "nodemon": "^2.x",
+    "supertest": "^6.x"
+  }
+}
